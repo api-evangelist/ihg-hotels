@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ihg Hotels Domain Security](https://apis.io/security/ihg-hotels/ihg-hotels-domain-security/)
+- [IHG Hotels & Resorts Domain Security](https://apis.io/security/ihg-hotels/ihg-hotels-domain-security/)
 
 ## Where to find this API
 
@@ -94,7 +94,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 11.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -103,7 +103,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 4.8 |
-| Access clarity | 34.2 |
+| Access clarity | 27.7 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,8 +128,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ihg-hotels/](https://apis.io/providers/ihg-hotels/).
 
